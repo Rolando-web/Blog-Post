@@ -1,0 +1,28 @@
+body {
+  background: #f0f2f5;
+}
+.container-center {
+  max-width: 600px;
+  margin: 40px auto;
+}
+.post img {
+  max-width: 100%;
+  border-radius: 10px;
+}
+.post {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  margin-bottom: 30px;
+  padding: 20px;
+}
+.form-section {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.07);
+  padding: 25px;
+  margin-bottom: 35px;
+}
+.btn-space {
+  margin-right: 10px;
+}
